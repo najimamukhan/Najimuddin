@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Academic profile, research, teaching and publications.">
+  <title>Your Name | Physics</title>
+  <style>
+    :root {
+      --navy: #142b45;
+      --blue: #245b83;
+      --pale: #eef3f7;
+      --ink: #263442;
+      --muted: #647383;
+      --white: #fff;
+      --line: #dce4eb;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--ink);
+      line-height: 1.65;
+      background: var(--white);
+    }
+    a { color: var(--blue); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    header {
+      background: var(--navy);
+      color: white;
+      padding: 18px 6%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .brand { font-size: 1.1rem; font-weight: 700; letter-spacing: .2px; }
+    nav { display: flex; flex-wrap: wrap; gap: 18px; }
+    nav a { color: #fff; font-size: .94rem; }
+    .hero {
+      background: linear-gradient(120deg, #142b45, #285c7e);
+      color: white;
+      padding: 76px 6%;
+    }
+    .hero-inner {
+      max-width: 1100px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: 1fr 230px;
+      gap: 44px;
+      align-items: center;
+    }
+    .eyebrow { color: #c8d9e8; text-transform: uppercase; letter-spacing: 2px; font-size: .8rem; }
+    h1 { font-size: clamp(2.2rem, 5vw, 3.6rem); line-height: 1.12; margin: 12px 0; }
+    .hero p { max-width: 680px; color: #e2ebf2; font-size: 1.08rem; }
+    .profile-placeholder {
+      width: 210px; height: 210px; border-radius: 50%;
+      border: 5px solid rgba(255,255,255,.35);
+      background: #dce6ef; color: #34516b;
+      display: grid; place-items: center; text-align: center;
+      padding: 20px; font-size: .9rem;
+    }
+    .buttons { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 25px; }
+    .button {
+      display: inline-block; padding: 10px 18px; border-radius: 5px;
+      background: white; color: var(--navy); font-weight: 700;
+    }
+    .button.outline { background: transparent; border: 1px solid #c8d9e8; color: white; }
+    main { max-width: 1100px; margin: auto; padding: 20px 6% 65px; }
+    section { padding: 42px 0; border-bottom: 1px solid var(--line); }
+    h2 { color: var(--navy); font-size: 1.8rem; margin: 0 0 16px; }
+    h3 { color: var(--navy); margin-bottom: 6px; }
+    .muted { color: var(--muted); }
+    .grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 18px; }
+    .card {
+      background: var(--pale); border: 1px solid var(--line);
+      border-radius: 8px; padding: 20px;
+    }
+    .publication { padding: 15px 0; border-bottom: 1px solid var(--line); }
+    .publication:last-child { border-bottom: 0; }
+    footer {
+      background: #f4f6f8; color: var(--muted);
+      padding: 25px 6%; text-align: center; font-size: .9rem;
+    }
+    @media (max-width: 700px) {
+      .hero-inner { grid-template-columns: 1fr; }
+      .profile-placeholder { width: 150px; height: 150px; }
+      .grid { grid-template-columns: 1fr; }
+      header { align-items: flex-start; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">YOUR NAME · PHYSICS</div>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#research">Research</a>
+      <a href="#publications">Publications</a>
+      <a href="#teaching">Teaching</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <div class="hero-inner">
+      <div>
+        <div class="eyebrow">Academic profile</div>
+        <h1>Your Name</h1>
+        <p><strong>Faculty Member / Researcher in Physics</strong><br>
+          Department of Physics, Aligarh Muslim University, Aligarh, India</p>
+        <p>Welcome to my academic website. My research and teaching interests include
+          [add your research areas and subjects here].</p>
+        <div class="buttons">
+          <a class="button" href="#publications">View publications</a>
+          <a class="button outline" href="YOUR_CV_LINK">Download CV</a>
+        </div>
+      </div>
+      <div class="profile-placeholder">Replace this area with your professional photograph</div>
+    </div>
+  </div>
+
+  <main>
+    <section id="about">
+      <h2>About Me</h2>
+      <p>Write a short professional introduction here: your current position, academic
+        background, research experience and areas of interest.</p>
+      <p class="muted">Department of Physics · Aligarh Muslim University · Aligarh, India</p>
+    </section>
+
+    <section id="research">
+      <h2>Research Interests</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Research Area 1</h3>
+          <p>Briefly describe your first research interest or current project.</p>
+        </div>
+        <div class="card">
+          <h3>Research Area 2</h3>
+          <p>Briefly describe another research interest or collaboration.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="publications">
+      <h2>Selected Publications</h2>
+      <div class="publication">
+        <strong>Paper title goes here</strong><br>
+        <span class="muted">Author(s), Journal, volume, page (year).</span><br>
+        <a href="YOUR_PAPER_LINK">Read paper</a>
+      </div>
+      <div class="publication">
+        <strong>Another paper title goes here</strong><br>
+        <span class="muted">Author(s), Journal, volume, page (year).</span><br>
+        <a href="YOUR_PAPER_LINK">Read paper</a>
+      </div>
+      <p><a href="YOUR_GOOGLE_SCHOLAR_LINK">Google Scholar</a> ·
+         <a href="YOUR_INSPIRE_LINK">INSPIRE-HEP</a> ·
+         <a href="YOUR_ORCID_LINK">ORCID</a></p>
+    </section>
+
+    <section id="teaching">
+      <h2>Teaching</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Courses</h3>
+          <p>List courses you teach, such as Mathematical Physics, Classical Mechanics
+            and Statistical Physics.</p>
+        </div>
+        <div class="card">
+          <h3>Lecture Materials</h3>
+          <p>Add links to notes, assignments, presentations and other teaching resources.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="activities">
+      <h2>Academic Activities</h2>
+      <ul>
+        <li>Invited talks and seminars</li>
+        <li>Conferences and workshops</li>
+        <li>Student supervision and mentoring</li>
+        <li>Academic outreach and departmental activities</li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p><strong>Department of Physics</strong><br>
+        Aligarh Muslim University, Aligarh, Uttar Pradesh, India</p>
+      <p>Email: <a href="mailto:YOUR_EMAIL">YOUR_EMAIL</a></p>
+      <p><a href="YOUR_LINKEDIN_LINK">LinkedIn</a> ·
+         <a href="YOUR_GOOGLE_SCHOLAR_LINK">Google Scholar</a> ·
+         <a href="YOUR_ORCID_LINK">ORCID</a></p>
+    </section>
+  </main>
+
+  <footer>
+    © <span id="year"></span> Your Name · Academic Website
+  </footer>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
